@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T12:58:38Z",
+  "generated_at_utc": "2026-11-28T20:49:54Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -181,49 +181,6 @@
     {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 43.167,
-      "close_d1": 40.051998,
-      "change_pts": 3.115002,
-      "change_pct": 0.07777394,
-      "daily_7d": [
-        {
-          "date": "2026-11-18",
-          "close": 44.999001
-        },
-        {
-          "date": "2026-11-19",
-          "close": 44.318001
-        },
-        {
-          "date": "2026-11-20",
-          "close": 41.035
-        },
-        {
-          "date": "2026-11-23",
-          "close": 43.146999
-        },
-        {
-          "date": "2026-11-24",
-          "close": 40.759998
-        },
-        {
-          "date": "2026-11-25",
-          "close": 40.051998
-        },
-        {
-          "date": "2026-11-27",
-          "close": 43.167
-        }
-      ],
-      "vol_annual": 0.63755374,
-      "vol_semiannual": 0.44984463,
-      "vol_quarterly": 0.45663861,
-      "vol_monthly": 0.63365808,
-      "vol_weekly": 1.04878885
-    },
-    {
-      "symbol": "HG=F",
-      "name": "Copper",
       "price": null,
       "close_d1": null,
       "change_pts": null,
@@ -234,6 +191,49 @@
       "vol_quarterly": null,
       "vol_monthly": null,
       "vol_weekly": null
+    },
+    {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "price": 5.517,
+      "close_d1": 5.3325,
+      "change_pts": 0.1845,
+      "change_pct": 0.0345992,
+      "daily_7d": [
+        {
+          "date": "2026-11-18",
+          "close": 5.6595
+        },
+        {
+          "date": "2026-11-19",
+          "close": 5.625
+        },
+        {
+          "date": "2026-11-20",
+          "close": 5.477
+        },
+        {
+          "date": "2026-11-23",
+          "close": 5.627
+        },
+        {
+          "date": "2026-11-24",
+          "close": 5.3625
+        },
+        {
+          "date": "2026-11-25",
+          "close": 5.3325
+        },
+        {
+          "date": "2026-11-27",
+          "close": 5.517
+        }
+      ],
+      "vol_annual": 0.27366857,
+      "vol_semiannual": 0.25981134,
+      "vol_quarterly": 0.27757385,
+      "vol_monthly": 0.34755323,
+      "vol_weekly": 0.55403322
     },
     {
       "symbol": "ZS=F",
