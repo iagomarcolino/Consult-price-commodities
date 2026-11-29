@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T20:49:54Z",
+  "generated_at_utc": "2026-11-29T01:52:04Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -181,16 +181,45 @@
     {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 43.167,
+      "close_d1": 40.051998,
+      "change_pts": 3.115002,
+      "change_pct": 0.07777394,
+      "daily_7d": [
+        {
+          "date": "2026-11-18",
+          "close": 44.999001
+        },
+        {
+          "date": "2026-11-19",
+          "close": 44.318001
+        },
+        {
+          "date": "2026-11-20",
+          "close": 41.035
+        },
+        {
+          "date": "2026-11-23",
+          "close": 43.146999
+        },
+        {
+          "date": "2026-11-24",
+          "close": 40.759998
+        },
+        {
+          "date": "2026-11-25",
+          "close": 40.051998
+        },
+        {
+          "date": "2026-11-27",
+          "close": 43.167
+        }
+      ],
+      "vol_annual": 0.63755374,
+      "vol_semiannual": 0.44984463,
+      "vol_quarterly": 0.45663861,
+      "vol_monthly": 0.63365808,
+      "vol_weekly": 1.04878885
     },
     {
       "symbol": "HG=F",
