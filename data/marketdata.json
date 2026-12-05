@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T23:26:00Z",
+  "generated_at_utc": "2026-12-05T04:37:13Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,10 +9,10 @@
     {
       "symbol": "CL=F",
       "name": "Crude Oil WTI",
-      "price": 83.07,
+      "price": 83.150002,
       "close_d1": 84.360001,
-      "change_pts": -1.290001,
-      "change_pct": -0.01529162,
+      "change_pts": -1.209999,
+      "change_pct": -0.01434328,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -40,14 +40,14 @@
         },
         {
           "date": "2026-12-04",
-          "close": 83.07
+          "close": 83.150002
         }
       ],
-      "vol_annual": 0.52095494,
-      "vol_semiannual": 0.48444501,
-      "vol_quarterly": 0.46384499,
-      "vol_monthly": 0.39259522,
-      "vol_weekly": 0.47292918
+      "vol_annual": 0.52093271,
+      "vol_semiannual": 0.48438793,
+      "vol_quarterly": 0.4637319,
+      "vol_monthly": 0.39221995,
+      "vol_weekly": 0.47100172
     },
     {
       "symbol": "BZ=F",
@@ -95,10 +95,10 @@
     {
       "symbol": "NG=F",
       "name": "Natural Gas",
-      "price": 3.553,
+      "price": 3.584,
       "close_d1": 3.659,
-      "change_pts": -0.106,
-      "change_pct": -0.02896965,
+      "change_pts": -0.075,
+      "change_pct": -0.02049735,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -126,22 +126,22 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3.553
+          "close": 3.584
         }
       ],
-      "vol_annual": 0.91331294,
-      "vol_semiannual": 0.45320191,
-      "vol_quarterly": 0.53349316,
-      "vol_monthly": 0.61306365,
-      "vol_weekly": 0.4966754
+      "vol_annual": 0.91312568,
+      "vol_semiannual": 0.45220197,
+      "vol_quarterly": 0.53164066,
+      "vol_monthly": 0.6069678,
+      "vol_weekly": 0.46309602
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3820.100098,
+      "price": 3783.300049,
       "close_d1": 3770.899902,
-      "change_pts": 49.200195,
-      "change_pct": 0.01304734,
+      "change_pts": 12.400146,
+      "change_pct": 0.00328838,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -169,22 +169,22 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3820.100098
+          "close": 3783.300049
         }
       ],
-      "vol_annual": 0.27836491,
-      "vol_semiannual": 0.25426149,
-      "vol_quarterly": 0.25234473,
-      "vol_monthly": 0.33827318,
-      "vol_weekly": 0.20439752
+      "vol_annual": 0.27815811,
+      "vol_semiannual": 0.25355285,
+      "vol_quarterly": 0.25066821,
+      "vol_monthly": 0.33413534,
+      "vol_weekly": 0.20614914
     },
     {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 46.5,
+      "price": 46.123001,
       "close_d1": 45.925999,
-      "change_pts": 0.574001,
-      "change_pct": 0.0124984,
+      "change_pts": 0.197002,
+      "change_pct": 0.00428956,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -212,22 +212,22 @@
         },
         {
           "date": "2026-12-04",
-          "close": 46.5
+          "close": 46.123001
         }
       ],
-      "vol_annual": 0.63876976,
-      "vol_semiannual": 0.44681658,
-      "vol_quarterly": 0.4641665,
-      "vol_monthly": 0.59139342,
-      "vol_weekly": 0.31618296
+      "vol_annual": 0.63869438,
+      "vol_semiannual": 0.44639368,
+      "vol_quarterly": 0.46316851,
+      "vol_monthly": 0.58896416,
+      "vol_weekly": 0.32531363
     },
     {
       "symbol": "HG=F",
       "name": "Copper",
-      "price": 5.6765,
+      "price": 5.6555,
       "close_d1": 5.618,
-      "change_pts": 0.0585,
-      "change_pct": 0.01041293,
+      "change_pts": 0.0375,
+      "change_pct": 0.00667496,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -255,14 +255,14 @@
         },
         {
           "date": "2026-12-04",
-          "close": 5.6765
+          "close": 5.6555
         }
       ],
-      "vol_annual": 0.2733467,
-      "vol_semiannual": 0.24957772,
-      "vol_quarterly": 0.27978171,
-      "vol_monthly": 0.35118337,
-      "vol_weekly": 0.15175854
+      "vol_annual": 0.27326577,
+      "vol_semiannual": 0.2492991,
+      "vol_quarterly": 0.27919308,
+      "vol_monthly": 0.34927273,
+      "vol_weekly": 0.14678988
     },
     {
       "symbol": "ZS=F",
@@ -310,10 +310,10 @@
     {
       "symbol": "ZC=F",
       "name": "Corn",
-      "price": 460.0,
+      "price": 460.25,
       "close_d1": 450.0,
-      "change_pts": 10.0,
-      "change_pct": 0.02222222,
+      "change_pts": 10.25,
+      "change_pct": 0.02277778,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -341,22 +341,22 @@
         },
         {
           "date": "2026-12-04",
-          "close": 460.0
+          "close": 460.25
         }
       ],
-      "vol_annual": 0.20841754,
-      "vol_semiannual": 0.23576288,
-      "vol_quarterly": 0.21950671,
-      "vol_monthly": 0.19311276,
-      "vol_weekly": 0.21217568
+      "vol_annual": 0.20846054,
+      "vol_semiannual": 0.23586265,
+      "vol_quarterly": 0.21974749,
+      "vol_monthly": 0.19384091,
+      "vol_weekly": 0.21479732
     },
     {
       "symbol": "ZW=F",
       "name": "Wheat",
-      "price": 583.0,
+      "price": 584.5,
       "close_d1": 561.5,
-      "change_pts": 21.5,
-      "change_pct": 0.03829029,
+      "change_pts": 23.0,
+      "change_pct": 0.04096171,
       "daily_7d": [
         {
           "date": "2026-11-25",
@@ -384,14 +384,14 @@
         },
         {
           "date": "2026-12-04",
-          "close": 583.0
+          "close": 584.5
         }
       ],
-      "vol_annual": 0.26704327,
-      "vol_semiannual": 0.29028068,
-      "vol_quarterly": 0.23436097,
-      "vol_monthly": 0.26460847,
-      "vol_weekly": 0.30113448
+      "vol_annual": 0.26732544,
+      "vol_semiannual": 0.29097244,
+      "vol_quarterly": 0.23622975,
+      "vol_monthly": 0.26946417,
+      "vol_weekly": 0.31831026
     },
     {
       "symbol": "KC=F",
