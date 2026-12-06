@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T11:24:27Z",
+  "generated_at_utc": "2026-12-06T19:27:23Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -439,45 +439,16 @@
     {
       "symbol": "SB=F",
       "name": "Sugar",
-      "price": 18.040001,
-      "close_d1": 18.15,
-      "change_pts": -0.109999,
-      "change_pct": -0.00606053,
-      "daily_7d": [
-        {
-          "date": "2026-11-25",
-          "close": 18.34
-        },
-        {
-          "date": "2026-11-27",
-          "close": 18.77
-        },
-        {
-          "date": "2026-11-30",
-          "close": 18.68
-        },
-        {
-          "date": "2026-12-01",
-          "close": 18.299999
-        },
-        {
-          "date": "2026-12-02",
-          "close": 18.120001
-        },
-        {
-          "date": "2026-12-03",
-          "close": 18.15
-        },
-        {
-          "date": "2026-12-04",
-          "close": 18.040001
-        }
-      ],
-      "vol_annual": 0.27455796,
-      "vol_semiannual": 0.31593392,
-      "vol_quarterly": 0.34359141,
-      "vol_monthly": 0.31148674,
-      "vol_weekly": 0.12998358
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     }
   ]
 }
