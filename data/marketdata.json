@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T10:03:44Z",
+  "generated_at_utc": "2026-12-13T02:00:08Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -95,16 +95,45 @@
     {
       "symbol": "NG=F",
       "name": "Natural Gas",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 3.971,
+      "close_d1": 3.974,
+      "change_pts": -0.003,
+      "change_pct": -0.00075491,
+      "daily_7d": [
+        {
+          "date": "2026-12-03",
+          "close": 3.659
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3.584
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3.477
+        },
+        {
+          "date": "2026-12-08",
+          "close": 3.607
+        },
+        {
+          "date": "2026-12-09",
+          "close": 3.648
+        },
+        {
+          "date": "2026-12-10",
+          "close": 3.974
+        },
+        {
+          "date": "2026-12-11",
+          "close": 3.971
+        }
+      ],
+      "vol_annual": 0.91594454,
+      "vol_semiannual": 0.46837785,
+      "vol_quarterly": 0.55659032,
+      "vol_monthly": 0.63563505,
+      "vol_weekly": 0.6927676
     },
     {
       "symbol": "GC=F",
