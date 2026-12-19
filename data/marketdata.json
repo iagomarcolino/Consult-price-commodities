@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T07:40:46Z",
+  "generated_at_utc": "2026-12-19T13:36:27Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -353,16 +353,45 @@
     {
       "symbol": "ZW=F",
       "name": "Wheat",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 550.5,
+      "close_d1": 552.5,
+      "change_pts": -2.0,
+      "change_pct": -0.00361991,
+      "daily_7d": [
+        {
+          "date": "2026-12-10",
+          "close": 541.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 534.75
+        },
+        {
+          "date": "2026-12-14",
+          "close": 528.75
+        },
+        {
+          "date": "2026-12-15",
+          "close": 562.75
+        },
+        {
+          "date": "2026-12-16",
+          "close": 546.25
+        },
+        {
+          "date": "2026-12-17",
+          "close": 552.5
+        },
+        {
+          "date": "2026-12-18",
+          "close": 550.5
+        }
+      ],
+      "vol_annual": 0.27279694,
+      "vol_semiannual": 0.30092702,
+      "vol_quarterly": 0.23905847,
+      "vol_monthly": 0.28775604,
+      "vol_weekly": 0.55394489
     },
     {
       "symbol": "KC=F",
