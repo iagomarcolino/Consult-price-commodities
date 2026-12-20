@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T19:02:33Z",
+  "generated_at_utc": "2026-12-20T22:22:25Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -52,16 +52,45 @@
     {
       "symbol": "BZ=F",
       "name": "Crude Oil Brent",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 87.800003,
+      "close_d1": 89.660004,
+      "change_pts": -1.860001,
+      "change_pct": -0.02074504,
+      "daily_7d": [
+        {
+          "date": "2026-12-10",
+          "close": 90.18
+        },
+        {
+          "date": "2026-12-11",
+          "close": 84.769997
+        },
+        {
+          "date": "2026-12-14",
+          "close": 84.779999
+        },
+        {
+          "date": "2026-12-15",
+          "close": 83.169998
+        },
+        {
+          "date": "2026-12-16",
+          "close": 86.18
+        },
+        {
+          "date": "2026-12-17",
+          "close": 89.660004
+        },
+        {
+          "date": "2026-12-18",
+          "close": 87.800003
+        }
+      ],
+      "vol_annual": 0.52194584,
+      "vol_semiannual": 0.50495013,
+      "vol_quarterly": 0.46453493,
+      "vol_monthly": 0.38891174,
+      "vol_weekly": 0.46223185
     },
     {
       "symbol": "NG=F",
