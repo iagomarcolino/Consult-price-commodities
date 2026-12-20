@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T02:25:25Z",
+  "generated_at_utc": "2026-12-20T08:35:04Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,10 +9,10 @@
     {
       "symbol": "CL=F",
       "name": "Crude Oil WTI",
-      "price": 81.25,
+      "price": 80.690002,
       "close_d1": 81.510002,
-      "change_pts": -0.260002,
-      "change_pct": -0.00318982,
+      "change_pts": -0.82,
+      "change_pct": -0.01006011,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -40,22 +40,22 @@
         },
         {
           "date": "2026-12-18",
-          "close": 81.25
+          "close": 80.690002
         }
       ],
-      "vol_annual": 0.52419495,
-      "vol_semiannual": 0.47723052,
-      "vol_quarterly": 0.44087367,
-      "vol_monthly": 0.41199232,
-      "vol_weekly": 0.37953197
+      "vol_annual": 0.5249344,
+      "vol_semiannual": 0.47744316,
+      "vol_quarterly": 0.44112779,
+      "vol_monthly": 0.41311704,
+      "vol_weekly": 0.39768201
     },
     {
       "symbol": "BZ=F",
       "name": "Crude Oil Brent",
-      "price": 90.019997,
+      "price": 87.800003,
       "close_d1": 89.660004,
-      "change_pts": 0.359993,
-      "change_pct": 0.00401509,
+      "change_pts": -1.860001,
+      "change_pct": -0.02074504,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -83,28 +83,57 @@
         },
         {
           "date": "2026-12-18",
-          "close": 90.019997
+          "close": 87.800003
         }
       ],
-      "vol_annual": 0.52090984,
-      "vol_semiannual": 0.50399949,
-      "vol_quarterly": 0.46310009,
-      "vol_monthly": 0.38331089,
-      "vol_weekly": 0.3962682
+      "vol_annual": 0.52194584,
+      "vol_semiannual": 0.50495013,
+      "vol_quarterly": 0.46453493,
+      "vol_monthly": 0.38891174,
+      "vol_weekly": 0.46223185
     },
     {
       "symbol": "NG=F",
       "name": "Natural Gas",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 3.571,
+      "close_d1": 3.607,
+      "change_pts": -0.036,
+      "change_pct": -0.0099806,
+      "daily_7d": [
+        {
+          "date": "2026-12-10",
+          "close": 3.974
+        },
+        {
+          "date": "2026-12-11",
+          "close": 3.971
+        },
+        {
+          "date": "2026-12-14",
+          "close": 3.939
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3.852
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3.897
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3.607
+        },
+        {
+          "date": "2026-12-18",
+          "close": 3.571
+        }
+      ],
+      "vol_annual": 0.91783718,
+      "vol_semiannual": 0.47817708,
+      "vol_quarterly": 0.58032023,
+      "vol_monthly": 0.65313439,
+      "vol_weekly": 0.53394288
     },
     {
       "symbol": "GC=F",
@@ -143,7 +172,7 @@
           "close": 3677.899902
         }
       ],
-      "vol_annual": 0.2808253,
+      "vol_annual": 0.2812262,
       "vol_semiannual": 0.24504502,
       "vol_quarterly": 0.26251872,
       "vol_monthly": 0.32958412,
@@ -152,10 +181,10 @@
     {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 42.745998,
+      "price": 43.139,
       "close_d1": 43.321999,
-      "change_pts": -0.576,
-      "change_pct": -0.01329579,
+      "change_pts": -0.182999,
+      "change_pct": -0.00422415,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -183,22 +212,22 @@
         },
         {
           "date": "2026-12-18",
-          "close": 42.745998
+          "close": 43.139
         }
       ],
-      "vol_annual": 0.64247711,
-      "vol_semiannual": 0.43712943,
-      "vol_quarterly": 0.47220219,
-      "vol_monthly": 0.59639446,
-      "vol_weekly": 0.60328803
+      "vol_annual": 0.64334975,
+      "vol_semiannual": 0.43689913,
+      "vol_quarterly": 0.47204234,
+      "vol_monthly": 0.59512065,
+      "vol_weekly": 0.59638099
     },
     {
       "symbol": "HG=F",
       "name": "Copper",
-      "price": 5.383,
+      "price": 5.45,
       "close_d1": 5.4115,
-      "change_pts": -0.0285,
-      "change_pct": -0.00526658,
+      "change_pts": 0.0385,
+      "change_pct": 0.00711445,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -226,22 +255,22 @@
         },
         {
           "date": "2026-12-18",
-          "close": 5.383
+          "close": 5.45
         }
       ],
-      "vol_annual": 0.27764746,
-      "vol_semiannual": 0.25706724,
-      "vol_quarterly": 0.26863151,
-      "vol_monthly": 0.33117362,
-      "vol_weekly": 0.3681017
+      "vol_annual": 0.2779743,
+      "vol_semiannual": 0.2572781,
+      "vol_quarterly": 0.26942543,
+      "vol_monthly": 0.3325802,
+      "vol_weekly": 0.36786919
     },
     {
       "symbol": "ZS=F",
       "name": "Soybeans",
-      "price": 1271.25,
+      "price": 1269.0,
       "close_d1": 1259.5,
-      "change_pts": 11.75,
-      "change_pct": 0.0093291,
+      "change_pts": 9.5,
+      "change_pct": 0.00754268,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -269,14 +298,14 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1271.25
+          "close": 1269.0
         }
       ],
-      "vol_annual": 0.1665923,
-      "vol_semiannual": 0.17912739,
-      "vol_quarterly": 0.14389997,
-      "vol_monthly": 0.12739633,
-      "vol_weekly": 0.17038089
+      "vol_annual": 0.16677205,
+      "vol_semiannual": 0.17898036,
+      "vol_quarterly": 0.14344354,
+      "vol_monthly": 0.12627785,
+      "vol_weekly": 0.16541354
     },
     {
       "symbol": "ZC=F",
@@ -315,7 +344,7 @@
           "close": 441.25
         }
       ],
-      "vol_annual": 0.21101482,
+      "vol_annual": 0.21100963,
       "vol_semiannual": 0.24197972,
       "vol_quarterly": 0.20671972,
       "vol_monthly": 0.22096672,
@@ -358,7 +387,7 @@
           "close": 550.5
         }
       ],
-      "vol_annual": 0.27279694,
+      "vol_annual": 0.27291275,
       "vol_semiannual": 0.30092702,
       "vol_quarterly": 0.23905847,
       "vol_monthly": 0.28775604,
@@ -367,10 +396,10 @@
     {
       "symbol": "KC=F",
       "name": "Coffee",
-      "price": 294.299988,
+      "price": 279.299988,
       "close_d1": 289.100006,
-      "change_pts": 5.199982,
-      "change_pct": 0.01798679,
+      "change_pts": -9.800018,
+      "change_pct": -0.03389837,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -398,22 +427,22 @@
         },
         {
           "date": "2026-12-18",
-          "close": 294.299988
+          "close": 279.299988
         }
       ],
-      "vol_annual": 0.39864686,
-      "vol_semiannual": 0.46010243,
-      "vol_quarterly": 0.29480453,
-      "vol_monthly": 0.2660691,
-      "vol_weekly": 0.17572134
+      "vol_annual": 0.39934753,
+      "vol_semiannual": 0.46207014,
+      "vol_quarterly": 0.30116267,
+      "vol_monthly": 0.28817687,
+      "vol_weekly": 0.36085161
     },
     {
       "symbol": "SB=F",
       "name": "Sugar",
-      "price": 17.75,
+      "price": 17.76,
       "close_d1": 17.76,
-      "change_pts": -0.01,
-      "change_pct": -0.00056308,
+      "change_pts": 0.0,
+      "change_pct": 0.0,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -441,14 +470,14 @@
         },
         {
           "date": "2026-12-18",
-          "close": 17.75
+          "close": 17.76
         }
       ],
-      "vol_annual": 0.27494009,
-      "vol_semiannual": 0.3170291,
-      "vol_quarterly": 0.33651739,
-      "vol_monthly": 0.31348093,
-      "vol_weekly": 0.19635913
+      "vol_annual": 0.27534057,
+      "vol_semiannual": 0.31701999,
+      "vol_quarterly": 0.33651379,
+      "vol_monthly": 0.31349172,
+      "vol_weekly": 0.19592921
     }
   ]
 }
