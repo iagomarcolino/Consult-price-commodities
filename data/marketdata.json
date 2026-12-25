@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T09:19:53Z",
+  "generated_at_utc": "2026-12-25T16:44:38Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -267,45 +267,16 @@
     {
       "symbol": "ZS=F",
       "name": "Soybeans",
-      "price": 1279.0,
-      "close_d1": 1284.75,
-      "change_pts": -5.75,
-      "change_pct": -0.00447558,
-      "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 1242.0
-        },
-        {
-          "date": "2026-12-17",
-          "close": 1259.5
-        },
-        {
-          "date": "2026-12-18",
-          "close": 1271.25
-        },
-        {
-          "date": "2026-12-21",
-          "close": 1295.25
-        },
-        {
-          "date": "2026-12-22",
-          "close": 1267.5
-        },
-        {
-          "date": "2026-12-23",
-          "close": 1284.75
-        },
-        {
-          "date": "2026-12-24",
-          "close": 1279.0
-        }
-      ],
-      "vol_annual": 0.16847323,
-      "vol_semiannual": 0.18296768,
-      "vol_quarterly": 0.15738679,
-      "vol_monthly": 0.16273991,
-      "vol_weekly": 0.25850466
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "ZC=F",
