@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:39:13Z",
+  "generated_at_utc": "2026-12-26T01:46:50Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -310,45 +310,16 @@
     {
       "symbol": "ZC=F",
       "name": "Corn",
-      "price": 445.75,
-      "close_d1": 447.0,
-      "change_pts": -1.25,
-      "change_pct": -0.00279642,
-      "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 437.75
-        },
-        {
-          "date": "2026-12-17",
-          "close": 441.5
-        },
-        {
-          "date": "2026-12-18",
-          "close": 441.25
-        },
-        {
-          "date": "2026-12-21",
-          "close": 448.75
-        },
-        {
-          "date": "2026-12-22",
-          "close": 442.75
-        },
-        {
-          "date": "2026-12-23",
-          "close": 447.0
-        },
-        {
-          "date": "2026-12-24",
-          "close": 445.75
-        }
-      ],
-      "vol_annual": 0.20952722,
-      "vol_semiannual": 0.24245165,
-      "vol_quarterly": 0.21094743,
-      "vol_monthly": 0.23121211,
-      "vol_weekly": 0.18552308
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "ZW=F",
