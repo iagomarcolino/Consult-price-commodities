@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "id": "cl-f",
+      "symbol": "CL=F",
+      "name": "Crude Oil WTI",
+      "displaySymbol": "CL",
+      "sector": "energy",
+      "sectorOrder": 1,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "bz-f",
+      "symbol": "BZ=F",
+      "name": "Crude Oil Brent",
+      "displaySymbol": "BZ",
+      "sector": "energy",
+      "sectorOrder": 1,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "ng-f",
+      "symbol": "NG=F",
+      "name": "Natural Gas",
+      "displaySymbol": "NG",
+      "sector": "energy",
+      "sectorOrder": 1,
+      "order": 3,
+      "decimals": 2
+    },
+
+    {
+      "id": "gc-f",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "displaySymbol": "GC",
+      "sector": "precious-metals",
+      "sectorOrder": 2,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "si-f",
+      "symbol": "SI=F",
+      "name": "Silver",
+      "displaySymbol": "SI",
+      "sector": "precious-metals",
+      "sectorOrder": 2,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "hg-f",
+      "symbol": "HG=F",
+      "name": "Copper",
+      "displaySymbol": "HG",
+      "sector": "industrial-metals",
+      "sectorOrder": 3,
+      "order": 1,
+      "decimals": 2
+    },
+
+    {
+      "id": "zc-f",
+      "symbol": "ZC=F",
+      "name": "Corn",
+      "displaySymbol": "ZC",
+      "sector": "grains",
+      "sectorOrder": 4,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "zw-f",
+      "symbol": "ZW=F",
+      "name": "Wheat",
+      "displaySymbol": "ZW",
+      "sector": "grains",
+      "sectorOrder": 4,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "zs-f",
+      "symbol": "ZS=F",
+      "name": "Soybeans",
+      "displaySymbol": "ZS",
+      "sector": "grains",
+      "sectorOrder": 4,
+      "order": 3,
+      "decimals": 2
+    },
+
+    {
+      "id": "kc-f",
+      "symbol": "KC=F",
+      "name": "Coffee",
+      "displaySymbol": "KC",
+      "sector": "softs",
+      "sectorOrder": 5,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "sb-f",
+      "symbol": "SB=F",
+      "name": "Sugar",
+      "displaySymbol": "SB",
+      "sector": "softs",
+      "sectorOrder": 5,
+      "order": 2,
+      "decimals": 2
+    }
+  ]
+}
